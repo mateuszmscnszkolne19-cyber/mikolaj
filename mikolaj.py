@@ -1,6 +1,3 @@
-# Zapisz ten kod jako np. app.py i uruchom komendą: streamlit run app.py
-# Do działania wymagane jest zainstalowanie bibliotek: streamlit, matplotlib, numpy
-
 import streamlit as st
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
